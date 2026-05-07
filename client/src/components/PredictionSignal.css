@@ -1,0 +1,11 @@
+.signal-card { margin-top: 20px; }
+.signal-title { font-size: 15px; font-weight: 600; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+.signal-badge { font-size: 10px; background: rgba(247,147,26,0.15); color: var(--accent); padding: 2px 7px; border-radius: 20px; font-weight: 600; }
+.signal-main  { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+.signal-confidence { font-size: 14px; font-weight: 400; color: var(--text-secondary); }
+.signal-indicators { display: flex; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+.indicator { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 8px 14px; font-size: 12px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 4px; }
+.indicator strong { font-size: 14px; color: var(--text-primary); }
+.signal-reasons { list-style: none; padding: 0; margin: 0 0 12px; font-size: 13px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 5px; }
+.signal-reasons li::before { content: '→ '; color: var(--accent); }
+.signal-disclaimer { font-size: 11px; color: var(--text-muted); margin: 0; }

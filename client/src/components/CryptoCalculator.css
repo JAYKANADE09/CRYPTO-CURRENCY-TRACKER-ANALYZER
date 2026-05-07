@@ -1,0 +1,9 @@
+.calc-card { margin-bottom: 16px; }
+.calc-title { font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+.calc-quick-coins { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+.calc-coin-btn { padding: 4px 10px; border-radius: 20px; border: 1px solid var(--border); background: var(--bg-secondary); color: var(--text-secondary); font-size: 12px; font-weight: 600; cursor: pointer; transition: var(--transition); }
+.calc-coin-btn.active, .calc-coin-btn:hover { border-color: var(--accent); color: var(--accent); background: rgba(247,147,26,0.08); }
+.calc-row { display: flex; align-items: flex-end; gap: 8px; margin-bottom: 12px; }
+.calc-arrow { padding: 0 4px 10px; color: var(--text-muted); font-size: 16px; }
+.calc-result { font-size: 24px; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+.calc-rate { font-size: 11px; margin: 0; }

@@ -1,0 +1,92 @@
+.crypto-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  cursor: pointer;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.crypto-card:hover {
+  border-color: rgba(247, 147, 26, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.coin-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.coin-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.coin-name   { font-size: 15px; font-weight: 600; }
+.coin-symbol { font-size: 12px; color: var(--text-secondary); text-transform: uppercase; }
+
+.watch-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  transition: var(--transition);
+  line-height: 1;
+}
+.watch-btn:hover  { color: var(--accent); transform: scale(1.2); }
+.watch-btn.watched{ color: var(--accent); }
+
+.card-price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.price-value {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+.price-change {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sparkline-wrap {
+  margin: 8px 0 12px;
+  height: 40px;
+}
+
+.card-stats {
+  display: flex;
+  gap: 16px;
+}
+.stat { flex: 1; }
+.stat-label {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+.stat-value { font-size: 13px; font-weight: 500; color: var(--text-secondary); }
+
+.card-rank {
+  position: absolute;
+  top: 12px;
+  right: 46px;
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 600;
+}

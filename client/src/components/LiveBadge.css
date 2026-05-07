@@ -1,0 +1,28 @@
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(63,185,80,0.1);
+  border: 1px solid rgba(63,185,80,0.3);
+  border-radius: 20px;
+  padding: 4px 10px;
+}
+.live-dot {
+  width: 7px; height: 7px;
+  background: var(--green);
+  border-radius: 50%;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.8); }
+}
+.live-text  { font-size: 11px; font-weight: 700; color: var(--green); letter-spacing: 1px; }
+.live-time  { font-size: 11px; color: var(--text-secondary); }
+
+.live-badge.stale {
+  background: rgba(248,81,73,0.1);
+  border-color: rgba(248,81,73,0.3);
+}
+.live-badge.stale .live-dot { background: var(--red); }
+.live-badge.stale .live-text { color: var(--red); }

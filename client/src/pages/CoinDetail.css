@@ -1,0 +1,111 @@
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0 0 20px;
+  transition: var(--transition);
+}
+.back-btn:hover { color: var(--text-primary); }
+
+.coin-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.coin-detail-identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+.coin-detail-img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+.coin-detail-name {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.coin-detail-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rank-badge {
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.coin-detail-price-block {
+  text-align: right;
+}
+.coin-detail-price {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 4px;
+}
+.coin-detail-price-secondary {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+.coin-detail-change {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.changes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.change-card {
+  text-align: center;
+  padding: 16px;
+}
+.change-label { display: block; font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+.change-value { font-size: 18px; font-weight: 700; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 20px;
+}
+.stats-section-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.stats-list { display: flex; flex-direction: column; gap: 0; }
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.stat-row:last-child { border-bottom: none; }
+.stat-row-label { color: var(--text-secondary); }
+.stat-row-value { font-weight: 500; text-align: right; }
+
+@media (max-width: 768px) {
+  .stats-grid { grid-template-columns: 1fr; }
+  .coin-detail-price { font-size: 24px; }
+  .coin-detail-header { flex-direction: column; align-items: flex-start; }
+  .coin-detail-price-block { text-align: left; }
+}
